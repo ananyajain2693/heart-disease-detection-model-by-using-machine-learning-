@@ -289,9 +289,7 @@ Potential improvements for future versions include:
 ---
 
 ## 👨‍💻 Author
-
-**Your Name**
-
+Ananya Paiya
 If you found this project useful, consider giving the repository a ⭐.
 
 ---
